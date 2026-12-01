@@ -12,6 +12,11 @@
           "at": "14:04",
           "status": "failed",
           "error": "Discovery returned no companies."
+        },
+        {
+          "at": "14:16",
+          "status": "failed",
+          "error": "No usable company research report was produced."
         }
       ]
     }
