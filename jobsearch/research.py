@@ -409,19 +409,15 @@ def validate_submission(report, tool_calls, rejection_count):
 
 def handle_submission(args, tool_calls, rejection_count):
     """Validate Gemini's report before accepting submission."""
+
     if not isinstance(args, dict):
         return {
             "accepted": False,
             "error": "Submission arguments must be a dictionary.",
         }
 
-    report = args.get("report")
-
-    if not isinstance(report, dict):
-        return {
-            "accepted": False,
-            "error": "The report must be a dictionary.",
-        }
+    # The tool schema defines report fields directly in args.
+    report = args
 
     return validate_submission(
         report=report,
@@ -552,7 +548,9 @@ def research_company(company, system_instruction, gemini=None):
                 {
                     "functionResponse": {
                         "name": name,
-                        "response": result,
+                        "response": {
+                            "result": result
+                        },
                     }
                 }
             )
