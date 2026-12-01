@@ -129,7 +129,7 @@ jobs:
         with:
           name: careercompass-dry-run
           path: |
-            dry_run_artifacts/
+            data/dry_runs/
             data/runs/
           if-no-files-found: warn
           retention-days: 7
@@ -141,7 +141,7 @@ jobs:
           git config user.name "jobsearch-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
-          git add data/
+          git add data/companies_done.json data/runs/
           if git diff --cached --quiet; then
             echo "No memory changes to save."
             exit 0
