@@ -1,0 +1,17 @@
+use_default_settings: true
+
+general:
+  debug: false
+
+server:
+  # The workflow supplies a fresh random value through the SEARXNG_SECRET
+  # environment variable for each GitHub Actions run.
+  secret_key: "${SEARXNG_SECRET}"
+  limiter: false
+  image_proxy: false
+  public_instance: false
+
+search:
+  formats:
+    - html
+    - json

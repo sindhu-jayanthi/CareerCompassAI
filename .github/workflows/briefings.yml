@@ -1,0 +1,161 @@
+name: Daily company briefings
+
+on:
+  schedule:
+    # 9:00 AM, 12:00 PM, 3:00 PM and 7:00 PM India time (UTC)
+    - cron: "30 3 * * *"
+    - cron: "30 6 * * *"
+    - cron: "30 9 * * *"
+    - cron: "30 13 * * *"
+    # Extra checks every two hours, 9:47 AM through 11:47 PM India time
+    - cron: "17 4-18/2 * * *"
+
+  workflow_dispatch:
+    inputs:
+      region:
+        description: "Region to run, or due to process anything currently due"
+        required: true
+        type: choice
+        options:
+          - due
+          - asia
+          - gulf
+          - europe
+          - americas
+      dry_run:
+        description: "Build the email without sending it"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: briefings
+  cancel-in-progress: false
+
+jobs:
+  briefings:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+
+      - name: Check whether a region is due
+        id: due
+        if: github.event_name != 'workflow_dispatch'
+        run: python3 -m jobsearch.due
+
+      - name: Set up Python 3.12
+        if: steps.due.outputs.due == 'true' || github.event_name == 'workflow_dispatch'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install Python dependencies
+        if: steps.due.outputs.due == 'true' || github.event_name == 'workflow_dispatch'
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Start SearXNG
+        if: steps.due.outputs.due == 'true' || github.event_name == 'workflow_dispatch'
+        continue-on-error: true
+        shell: bash
+        run: |
+          export SEARXNG_SECRET="$(openssl rand -hex 32)"
+          echo "SEARXNG_SECRET=$SEARXNG_SECRET" >> "$GITHUB_ENV"
+
+          docker run -d \
+            --name careercompass-searxng \
+            -p 8080:8080 \
+            -e SEARXNG_SECRET="$SEARXNG_SECRET" \
+            -v "$GITHUB_WORKSPACE/searxng/settings.yml:/etc/searxng/settings.yml:ro" \
+            searxng/searxng:latest
+
+          for attempt in $(seq 1 24); do
+            if curl --silent --fail \
+              "http://localhost:8080/search?q=healthcheck&format=json" \
+              -o /tmp/searxng-health.json; then
+              echo "SearXNG is responding."
+              exit 0
+            fi
+            echo "Waiting for SearXNG ($attempt/24)..."
+            sleep 5
+          done
+
+          echo "SearXNG did not become ready; the application will use its fallback search engines."
+          docker logs careercompass-searxng || true
+          exit 1
+
+      - name: Research and send briefing
+        if: steps.due.outputs.due == 'true' || github.event_name == 'workflow_dispatch'
+        env:
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          TO_EMAIL: ${{ secrets.TO_EMAIL }}
+          CC_EMAILS: ${{ secrets.CC_EMAILS }}
+          SEARXNG_URL: http://localhost:8080
+        shell: bash
+        run: |
+          if [[ "$GITHUB_EVENT_NAME" == "workflow_dispatch" ]]; then
+            REGION="${{ inputs.region }}"
+            if [[ "${{ inputs.dry_run }}" == "true" ]]; then
+              DRY_RUN="--dry-run"
+            else
+              DRY_RUN=""
+            fi
+
+            if [[ "$REGION" == "due" ]]; then
+              python -m jobsearch.main --due $DRY_RUN
+            else
+              python -m jobsearch.main --region "$REGION" $DRY_RUN
+            fi
+          else
+            python -m jobsearch.main --due
+          fi
+
+      - name: Upload dry-run artifacts
+        if: always() && github.event_name == 'workflow_dispatch' && inputs.dry_run
+        uses: actions/upload-artifact@v4
+        with:
+          name: careercompass-dry-run
+          path: |
+            dry_run_artifacts/
+            data/runs/
+          if-no-files-found: warn
+          retention-days: 7
+
+      - name: Save memory files to repository
+        if: always() && (steps.due.outputs.due == 'true' || github.event_name == 'workflow_dispatch')
+        shell: bash
+        run: |
+          git config user.name "jobsearch-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No memory changes to save."
+            exit 0
+          fi
+
+          git commit -m "Update CareerCompass AI memory"
+
+          for attempt in 1 2 3 4 5; do
+            if git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}"; then
+              echo "Memory files saved."
+              exit 0
+            fi
+            echo "Push attempt $attempt failed; retrying..."
+            sleep $((attempt * 3))
+          done
+
+          echo "Could not save memory files after five attempts."
+          exit 1
