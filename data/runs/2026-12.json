@@ -37,6 +37,26 @@
             "AgileAlgo",
             "Kodland"
           ]
+        },
+        {
+          "at": "18:38",
+          "status": "dry_run",
+          "company": "Syfe",
+          "warnings": [],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 8
+          },
+          "tried": [
+            "Arize AI",
+            "Syfe",
+            "LangChain",
+            "Apryse",
+            "Dataiku",
+            "AgileAlgo",
+            "Binance",
+            "Ailytics"
+          ]
         }
       ]
     }
