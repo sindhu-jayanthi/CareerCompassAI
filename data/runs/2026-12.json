@@ -7,6 +7,11 @@
           "at": "13:50",
           "status": "failed",
           "error": "Discovery returned no companies."
+        },
+        {
+          "at": "14:04",
+          "status": "failed",
+          "error": "Discovery returned no companies."
         }
       ]
     }
