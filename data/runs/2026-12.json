@@ -63,7 +63,7 @@
   },
   "2026-12-02": {
     "asia": {
-      "status": "failed",
+      "status": "sent",
       "attempts": [
         {
           "at": "10:19",
@@ -72,6 +72,35 @@
         },
         {
           "at": "11:19",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        },
+        {
+          "at": "12:43",
+          "status": "sent",
+          "company": "Binance",
+          "warnings": [
+            "Headquarters is outside the region or regional HQ evidence is insufficient"
+          ],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 9
+          },
+          "tried": [
+            "Binance",
+            "LangChain",
+            "Intrinsic",
+            "OpenAI",
+            "Apryse"
+          ]
+        }
+      ]
+    },
+    "gulf": {
+      "status": "failed",
+      "attempts": [
+        {
+          "at": "12:45",
           "status": "failed",
           "error": "No usable company research report was produced."
         }

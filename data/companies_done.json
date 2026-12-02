@@ -1,3 +1,11 @@
 {
-  "companies": []
+  "companies": [
+    {
+      "name": "Binance",
+      "domain": "binance.com",
+      "region": "asia",
+      "date": "2026-12-02",
+      "mode": "Strong fit for remote technical customer success, AI application engineering, and technical business development roles, leveraging the candidate's dual background in software engineering (Python/FastAPI/AI) and international sales/customer engagement."
+    }
+  ]
 }
