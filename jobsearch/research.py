@@ -94,19 +94,22 @@ TOOLS = [
                         "regional_hq_country": {
                             "type": "STRING",
                             "description": (
-                                "The country where the company has its regional headquarters. "
-                                "For Asia and Gulf research, identify the regional headquarters "
-                                "country if the global headquarters is outside the target region. "
-                                "Leave empty if not verified."
-                                )
+                                 "Country of the company's officially established regional "
+                                 "headquarters. Do not use an ordinary office, operational "
+                                 "hub, hiring location or employee presence as a regional HQ. "
+                                 "Leave empty if a regional headquarters cannot be verified."
+                            )
                         },
                         "regional_hq_evidence": {
-                                "type": "STRING",
+                            "type": "STRING",
                                 "description": (
-                                    "Evidence supporting the existence of the regional headquarters "
-                                    "in the identified country. Include a factual explanation and "
-                                    "source-based details. Leave empty if not verified."
-                                )
+                                 "Source-based evidence explicitly establishing that the "
+                                 "company has a regional headquarters in the identified "
+                                 "country. Explain the headquarters function and include "
+                                 "supporting facts. A general office, operational hub or "
+                                 "recruitment presence is not sufficient. Leave empty if "
+                                 "not verified."
+                            )
                         },
                         "employee_count": {"type": "INTEGER"},
                         "funding_or_revenue": {"type": "STRING"},
@@ -124,15 +127,42 @@ TOOLS = [
                         },
 
                         # Remote work and hiring evidence
-                        "remote_first": {"type": "STRING"},
+                        "remote_first": {
+                            "type": "STRING",
+                            "description": (
+                                "State Yes only when reliable evidence establishes that "
+                                 "the company operates as a remote-first organisation. "
+                                 "A hybrid policy, occasional work-from-home option, or "
+                                 "remote vacancies alone do not establish remote-first "
+                                 "status. State No when evidence contradicts remote-first "
+                                 "status. State Unclear when it cannot be verified."
+                            )
+                        },
                         "remote_evidence": {
                             "type": "ARRAY",
                             "items": {"type": "STRING"},
+                            "description":(
+                                "Provide specific source-based evidence supporting the "
+                                "remote-first status. Include the policy, distributed "
+                                "workforce information or other relevant facts. Do not "
+                                "submit only a URL without explaining what it establishes.")
                         },
-                        "global_hiring": {"type": "STRING"},
+                        "global_hiring": {
+                            "type": "STRING",
+                            "description": (
+                                "State whether the company hires across countries. "
+                               "Distinguish actual international hiring from merely "
+                               "having offices in multiple countries."
+                            )
+                        },
                         "global_hiring_evidence": {
                             "type": "ARRAY",
                             "items": {"type": "STRING"},
+                            "description": (
+                                "Provide specific evidence of hiring across countries, "
+                                 "such as international job locations, country eligibility "
+                                 "or a documented global hiring policy."
+                            )
                         },
                         "hires_from_india": {"type": "STRING"},
                         "india_hiring_evidence": {

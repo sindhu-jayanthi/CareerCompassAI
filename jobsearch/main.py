@@ -68,15 +68,29 @@ RESEARCH RULES
    leadership announcements and credible publications.
 6. Distinguish verified facts from reasonable observations.
 7. Leave unverifiable fields empty.
-8. Investigate remote-first work and international hiring carefully.
-9. Hiring candidates from India is a bonus, not a mandatory condition.
-10. Match opportunities to the candidate's actual experience.
+8. Verify whether the company is genuinely remote-first.
+   A hybrid policy or occasional remote vacancies do not prove
+   that the company is remote-first.
+9. Verify international hiring separately from remote work.
+   Having offices in multiple countries does not automatically
+   prove global hiring.
+10. Hiring candidates from India is a bonus, not a mandatory
+    condition. Never make assumptions about India eligibility.
 11. Use web_search, read_page, company_news, open_roles
     and submit_report.
 12. Complete at least 8 tool calls before submitting.
 13. Maximum 24 tool calls.
 14. If a report is returned with missing research areas,
     continue investigating before submitting again.
+    15. For regional headquarters, distinguish an officially
+    established regional headquarters from an ordinary office,
+    operational hub or hiring location.
+15. For regional headquarters, distinguish an officially
+    established regional headquarters from an ordinary office,
+    operational hub or hiring location.
+16. For remote-first and regional headquarters claims,
+    provide factual explanations supported by source URLs.
+    If evidence is unclear, state Unclear or leave it empty.
 
 12-STEP RESEARCH PLAN
 ---------------------
@@ -416,8 +430,13 @@ Evaluate:
    Does the company have at least 100 employees?
 
 3. remote:
-   Is the company remote-first or does it clearly support
-   remote work across countries?
+   Is the company genuinely remote-first?
+
+   Do not treat a hybrid company or a company with a few
+   remote vacancies as remote-first.
+   Look for evidence of a distributed workforce,
+   a remote-first operating model or an explicit
+   remote-first company policy.
 
 4. global_hiring:
    Does the company hire employees across multiple countries?
@@ -528,7 +547,13 @@ ADDITIONAL SEARCH RESULTS:
 COMPANY:
 {company.get("name", "")}
 
-Does the company support remote work across countries?
+Does the company operate as a genuinely remote-first
+organisation?
+Remote vacancies alone, hybrid policies and occasional
+work-from-home options are not sufficient evidence.
+
+Return yes only when the company's remote-first operating
+model is supported by evidence.
 
 Return ONLY JSON:
 {{

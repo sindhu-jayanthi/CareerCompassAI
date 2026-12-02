@@ -4,7 +4,6 @@ from urllib.parse import urlparse
 from jobsearch.config import MIN_EMPLOYEES, REGIONS
 from jobsearch.state import load_companies
 
-
 # --------------------------------------------------
 # COUNTRY ALIASES
 # --------------------------------------------------
@@ -21,7 +20,6 @@ COUNTRY_ALIASES = {
     "ksa": "saudi arabia",
 }
 
-
 def normalise_country(country):
     """Convert country aliases into standard country names."""
 
@@ -29,9 +27,7 @@ def normalise_country(country):
         return ""
 
     country = country.strip().lower()
-
     return COUNTRY_ALIASES.get(country, country)
-
 
 # --------------------------------------------------
 # COMPANY NAME AND DOMAIN NORMALISATION
@@ -44,8 +40,6 @@ def normalise_name(name):
         return ""
 
     name = name.lower().strip()
-
-    # Remove punctuation before checking suffixes.
     name = name.replace(".", "").replace(",", "")
 
     suffixes = (
@@ -71,7 +65,6 @@ def normalise_name(name):
         if character.isalnum()
     )
 
-
 def normalise_domain(website):
     """Extract a comparable domain from a website URL."""
 
@@ -93,7 +86,6 @@ def normalise_domain(website):
 
     except ValueError:
         return ""
-
 
 # --------------------------------------------------
 # PREVIOUSLY SENT COMPANIES
@@ -136,6 +128,56 @@ def previously_sent(name, website):
 
     return False
 
+# --------------------------------------------------
+# EVIDENCE VALIDATION HELPERS
+# --------------------------------------------------
+
+def is_remote_first(report):
+    """Require an explicit affirmative remote-first status."""
+
+    value = report.get("remote_first")
+
+    if value is True:
+        return True
+
+    if not isinstance(value, str):
+        return False
+
+    value = value.strip().lower()
+
+    affirmative_starts = (
+        "yes",
+        "true",
+        "confirmed remote-first",
+        "confirmed: remote-first",
+        "remote-first",
+        "remote first",
+    )
+
+    return value.startswith(affirmative_starts)
+def has_regional_hq_proof(evidence):
+    """
+    Require evidence to explicitly refer to a headquarters.
+
+    A general operational hub or hiring presence is not enough.
+    """
+
+    if not isinstance(evidence, str):
+        return False
+
+    evidence = evidence.strip().lower()
+
+    if len(evidence) < 25:
+        return False
+
+    hq_terms = (
+        "headquarters",
+        "headquarter",
+        "regional hq",
+        "regional headquarters",
+    )
+
+    return any(term in evidence for term in hq_terms)
 
 # --------------------------------------------------
 # FINAL COMPANY QUALIFICATION
@@ -190,12 +232,9 @@ def problems(report, region, disqualified=False):
             "regional_hq_evidence", ""
         )
 
-        if not isinstance(regional_evidence, str):
-            regional_evidence = ""
-
         regional_hq_is_eligible = (
             regional_hq_country in eligible_countries
-            and len(regional_evidence.strip()) >= 25
+            and has_regional_hq_proof(regional_evidence)
         )
 
     if not hq_is_eligible and not regional_hq_is_eligible:
@@ -222,7 +261,7 @@ def problems(report, region, disqualified=False):
         )
 
     # ----------------------------------------------
-    # REMOTE-FIRST EVIDENCE
+    # REMOTE-FIRST CHECK
     # ----------------------------------------------
 
     remote_evidence = report.get("remote_evidence", "")
@@ -232,6 +271,11 @@ def problems(report, region, disqualified=False):
 
     if len(remote_evidence.strip()) < 20:
         issues.append("Insufficient remote-work evidence")
+
+    if not is_remote_first(report):
+        issues.append(
+            "Company is not confirmed as remote-first"
+        )
 
     # ----------------------------------------------
     # GLOBAL HIRING EVIDENCE
@@ -284,7 +328,6 @@ def problems(report, region, disqualified=False):
         issues.append("Company has already been recommended")
 
     return issues
-
 
 # --------------------------------------------------
 # FALLBACK COMPANY SCORING
