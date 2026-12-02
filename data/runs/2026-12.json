@@ -69,6 +69,11 @@
           "at": "10:19",
           "status": "failed",
           "error": "No usable company research report was produced."
+        },
+        {
+          "at": "11:19",
+          "status": "failed",
+          "error": "No usable company research report was produced."
         }
       ]
     }
