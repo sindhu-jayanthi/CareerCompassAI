@@ -103,6 +103,38 @@
           "at": "12:45",
           "status": "failed",
           "error": "No usable company research report was produced."
+        },
+        {
+          "at": "17:30",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        }
+      ]
+    },
+    "europe": {
+      "status": "sent",
+      "attempts": [
+        {
+          "at": "17:40",
+          "status": "sent",
+          "company": "Kodland",
+          "warnings": [],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 9,
+            "gemini-3.1-flash-lite": 4,
+            "gemini-flash-lite-latest": 2
+          },
+          "tried": [
+            "Ciklum",
+            "Kodland",
+            "Canonical",
+            "DeepL",
+            "Synthesia",
+            "Mistral AI",
+            "n8n",
+            "Strapi"
+          ]
         }
       ]
     }
