@@ -141,7 +141,7 @@
   },
   "2026-12-03": {
     "europe": {
-      "status": "pending",
+      "status": "sent",
       "attempts": [
         {
           "at": "11:47",
@@ -155,6 +155,19 @@
           "tried": [
             "Canonical",
             "Ciklum"
+          ]
+        },
+        {
+          "at": "17:35",
+          "status": "sent",
+          "company": "Canonical",
+          "warnings": [],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 11
+          },
+          "tried": [
+            "Canonical"
           ]
         }
       ]
@@ -171,6 +184,11 @@
           "at": "13:32",
           "status": "failed",
           "error": "No usable company research report was produced."
+        },
+        {
+          "at": "17:27",
+          "status": "failed",
+          "error": "No usable company research report was produced."
         }
       ]
     },
@@ -184,6 +202,11 @@
         },
         {
           "at": "13:34",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        },
+        {
+          "at": "17:30",
           "status": "failed",
           "error": "No usable company research report was produced."
         }
