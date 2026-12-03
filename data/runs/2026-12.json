@@ -166,6 +166,11 @@
           "at": "12:45",
           "status": "failed",
           "error": "No usable company research report was produced."
+        },
+        {
+          "at": "13:32",
+          "status": "failed",
+          "error": "No usable company research report was produced."
         }
       ]
     },
@@ -174,6 +179,11 @@
       "attempts": [
         {
           "at": "12:47",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        },
+        {
+          "at": "13:34",
           "status": "failed",
           "error": "No usable company research report was produced."
         }
