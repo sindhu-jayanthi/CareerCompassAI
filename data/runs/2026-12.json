@@ -138,5 +138,26 @@
         }
       ]
     }
+  },
+  "2026-12-03": {
+    "europe": {
+      "status": "pending",
+      "attempts": [
+        {
+          "at": "11:47",
+          "status": "dry_run",
+          "company": "Canonical",
+          "warnings": [],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 10
+          },
+          "tried": [
+            "Canonical",
+            "Ciklum"
+          ]
+        }
+      ]
+    }
   }
 }
