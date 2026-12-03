@@ -158,6 +158,26 @@
           ]
         }
       ]
+    },
+    "asia": {
+      "status": "failed",
+      "attempts": [
+        {
+          "at": "12:45",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        }
+      ]
+    },
+    "gulf": {
+      "status": "failed",
+      "attempts": [
+        {
+          "at": "12:47",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        }
+      ]
     }
   }
 }
