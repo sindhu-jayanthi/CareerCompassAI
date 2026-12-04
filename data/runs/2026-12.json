@@ -262,6 +262,16 @@
           ]
         }
       ]
+    },
+    "gulf": {
+      "status": "failed",
+      "attempts": [
+        {
+          "at": "12:22",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        }
+      ]
     }
   }
 }
