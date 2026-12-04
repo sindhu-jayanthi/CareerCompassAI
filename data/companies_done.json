@@ -34,6 +34,20 @@
       "region": "asia",
       "date": "2026-12-04",
       "mode": "Strong fit for roles combining technical AI application development (FastAPI, Python, LLMs) and customer-facing engagement, customer success, or solutions engineering, given her 4.5 years of international sales/CS experience and current GenAI projects."
+    },
+    {
+      "name": "n8n",
+      "domain": "n8n.io",
+      "region": "europe",
+      "date": "2026-12-04",
+      "mode": "Strong fit for technical-commercial roles like Solutions Engineer, Technical Customer Success, or AI Implementation Engineer. The candidate's combination of 4.5 years of international B2B client engagement, technical onboarding, and hands-on Python/FastAPI/Gemini AI development bridges the gap between customer requirements and n8n's complex automation and AI orchestration capabilities."
+    },
+    {
+      "name": "Turing",
+      "domain": "turing.com",
+      "region": "americas",
+      "date": "2026-12-04",
+      "mode": "Highly suitable for Jayanthi Sindhura across Solutions Engineer, Technical Customer Success Manager, Technical Business Development, AI Implementation Engineer, and Junior/Mid-level Python & AI Application Developer roles due to her background bridging B2B sales/customer success and hands-on Python/FastAPI/Generative AI project development."
     }
   ]
 }

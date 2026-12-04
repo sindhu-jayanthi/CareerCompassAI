@@ -270,6 +270,60 @@
           "at": "12:22",
           "status": "failed",
           "error": "No usable company research report was produced."
+        },
+        {
+          "at": "20:42",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        }
+      ]
+    },
+    "europe": {
+      "status": "sent",
+      "attempts": [
+        {
+          "at": "20:49",
+          "status": "sent",
+          "company": "n8n",
+          "warnings": [],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 10
+          },
+          "tried": [
+            "Ciklum",
+            "Xebia",
+            "Revolut",
+            "Mistral AI",
+            "n8n",
+            "Space44",
+            "Deloitte",
+            "B3 Consulting Group"
+          ]
+        }
+      ]
+    },
+    "americas": {
+      "status": "sent",
+      "attempts": [
+        {
+          "at": "21:36",
+          "status": "sent",
+          "company": "Turing",
+          "warnings": [],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 11
+          },
+          "tried": [
+            "Mercor",
+            "Invisible Technologies",
+            "Drivetrain",
+            "Aidaptive",
+            "RxCloud",
+            "Turing",
+            "Crossover"
+          ]
         }
       ]
     }
