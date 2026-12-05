@@ -335,7 +335,7 @@
   },
   "2026-12-05": {
     "asia": {
-      "status": "failed",
+      "status": "sent",
       "attempts": [
         {
           "at": "18:00",
@@ -346,6 +346,27 @@
           "at": "18:50",
           "status": "failed",
           "error": "No usable company research report was produced."
+        },
+        {
+          "at": "21:24",
+          "status": "sent",
+          "company": "Avomind",
+          "warnings": [
+            "Company is not confirmed as remote-first"
+          ],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 8
+          },
+          "tried": [
+            "AgileAlgo",
+            "Arize AI",
+            "Cognition",
+            "LangChain",
+            "Avomind",
+            "BCA Technology",
+            "Hermeneutic Investments"
+          ]
         }
       ]
     },
@@ -359,6 +380,11 @@
         },
         {
           "at": "18:52",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        },
+        {
+          "at": "21:26",
           "status": "failed",
           "error": "No usable company research report was produced."
         }
@@ -385,6 +411,29 @@
             "Pennylane",
             "EUROPEAN DYNAMICS",
             "Synthesia"
+          ]
+        }
+      ]
+    },
+    "americas": {
+      "status": "sent",
+      "attempts": [
+        {
+          "at": "21:40",
+          "status": "sent",
+          "company": "Mercor",
+          "warnings": [],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 8
+          },
+          "tried": [
+            "Mercor",
+            "Drivetrain",
+            "RxCloud",
+            "Aidaptive",
+            "Invisible Technologies",
+            "micro1"
           ]
         }
       ]

@@ -55,6 +55,20 @@
       "region": "europe",
       "date": "2026-12-05",
       "mode": "While Pennylane represents a stellar target for its technical stack (Python, FastAPI, PostgreSQL, AI integrations) and hybrid customer-facing engineering roles, candidate Jayanthi Sindhura is based in Hyderabad, India, and Pennylane's remote-friendly policy is strictly restricted to approved European countries (France, Germany, Spain, Italy, Portugal, UK). Therefore, direct employment at Pennylane is currently precluded unless relocating to Europe."
+    },
+    {
+      "name": "Avomind",
+      "domain": "avomind.com",
+      "region": "asia",
+      "date": "2026-12-05",
+      "mode": "Strong fit for roles spanning Technical Business Development, Solutions Engineering, Technical Customer Success, AI Implementation, or Junior/Mid-Level GenAI Application Development across Avomind's client network or internal tech initiatives."
+    },
+    {
+      "name": "Mercor",
+      "domain": "mercor.com",
+      "region": "americas",
+      "date": "2026-12-05",
+      "mode": "Strong fit for remote contract or full-time roles bridging technical implementation and client/operations engagement, such as Technical Customer Success, AI Implementation, Python/FastAPI Development, or AI Operations, leveraging her 4.5 years of US B2B/B2C sales/customer success experience and hands-on FastAPI & Gemini project development."
     }
   ]
 }
