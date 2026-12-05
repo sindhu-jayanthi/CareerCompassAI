@@ -332,5 +332,52 @@
         }
       ]
     }
+  },
+  "2026-12-05": {
+    "asia": {
+      "status": "failed",
+      "attempts": [
+        {
+          "at": "18:00",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        }
+      ]
+    },
+    "gulf": {
+      "status": "failed",
+      "attempts": [
+        {
+          "at": "18:01",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        }
+      ]
+    },
+    "europe": {
+      "status": "sent",
+      "attempts": [
+        {
+          "at": "18:04",
+          "status": "sent",
+          "company": "Pennylane",
+          "warnings": [],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 10
+          },
+          "tried": [
+            "Ciklum",
+            "Xebia",
+            "Nebius",
+            "Avenga",
+            "Hostaway",
+            "Pennylane",
+            "EUROPEAN DYNAMICS",
+            "Synthesia"
+          ]
+        }
+      ]
+    }
   }
 }
