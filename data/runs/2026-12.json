@@ -478,6 +478,11 @@
           "at": "18:58",
           "status": "failed",
           "error": "No usable company research report was produced."
+        },
+        {
+          "at": "21:23",
+          "status": "failed",
+          "error": "No usable company research report was produced."
         }
       ]
     },
@@ -506,6 +511,31 @@
             "Hugging Face",
             "EUROPEAN DYNAMICS",
             "Avenga"
+          ]
+        }
+      ]
+    },
+    "americas": {
+      "status": "sent",
+      "attempts": [
+        {
+          "at": "21:28",
+          "status": "sent",
+          "company": "Invisible Technologies",
+          "warnings": [],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 9
+          },
+          "tried": [
+            "Cresta",
+            "Invisible Technologies",
+            "Drivetrain",
+            "Aidaptive",
+            "Ciklum",
+            "RxCloud",
+            "GitLab",
+            "Signifyd"
           ]
         }
       ]
