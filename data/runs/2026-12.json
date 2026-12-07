@@ -540,5 +540,72 @@
         }
       ]
     }
+  },
+  "2026-12-07": {
+    "asia": {
+      "status": "failed",
+      "attempts": [
+        {
+          "at": "19:33",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        }
+      ]
+    },
+    "gulf": {
+      "status": "failed",
+      "attempts": [
+        {
+          "at": "19:34",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        }
+      ]
+    },
+    "europe": {
+      "status": "sent",
+      "attempts": [
+        {
+          "at": "19:42",
+          "status": "sent",
+          "company": "Hostaway",
+          "warnings": [],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 11
+          },
+          "tried": [
+            "Ciklum",
+            "ITHR Technologies Consulting LLC",
+            "Hostaway",
+            "Nebius"
+          ]
+        }
+      ]
+    },
+    "americas": {
+      "status": "sent",
+      "attempts": [
+        {
+          "at": "20:29",
+          "status": "sent",
+          "company": "Hugging Face",
+          "warnings": [],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 8
+          },
+          "tried": [
+            "Scale AI",
+            "Hugging Face",
+            "GitLab",
+            "Affirm",
+            "Drivetrain",
+            "Cresta",
+            "Aidaptive"
+          ]
+        }
+      ]
+    }
   }
 }

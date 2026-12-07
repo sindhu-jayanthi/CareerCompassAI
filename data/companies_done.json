@@ -90,6 +90,20 @@
       "region": "americas",
       "date": "2026-12-06",
       "mode": "Excellent fit for remote roles combining client-facing communication, business operations, AI data operations, customer success, or technical enablement. The candidate's background in B2B/B2C sales, onboarding, client coordination, and foundational Python/FastAPI/GenAI projects aligns exceptionally well with Invisible's AI Operations, Growth Operations, Client Delivery, and AI Training Management teams."
+    },
+    {
+      "name": "Hostaway",
+      "domain": "hostaway.com",
+      "region": "europe",
+      "date": "2026-12-07",
+      "mode": "Strong fit for junior/mid-level AI application engineering, technical customer success, or solutions engineering roles that require both client-facing communication and Python/API technical proficiency."
+    },
+    {
+      "name": "Hugging Face",
+      "domain": "huggingface.co",
+      "region": "americas",
+      "date": "2026-12-07",
+      "mode": "While direct remote employment from India is restricted by regional job filters (US/EMEA Remote), Jayanthi's Python and Generative AI project background makes her an ideal candidate for open-source code contributions and technical community engagement."
     }
   ]
 }
