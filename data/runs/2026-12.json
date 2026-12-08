@@ -626,6 +626,70 @@
           "at": "10:32",
           "status": "failed",
           "error": "No usable company research report was produced."
+        },
+        {
+          "at": "20:21",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        }
+      ]
+    },
+    "gulf": {
+      "status": "failed",
+      "attempts": [
+        {
+          "at": "20:24",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        }
+      ]
+    },
+    "europe": {
+      "status": "sent",
+      "attempts": [
+        {
+          "at": "20:30",
+          "status": "sent",
+          "company": "Ravelin",
+          "warnings": [],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 3
+          },
+          "tried": [
+            "Ciklum",
+            "Xebia",
+            "Nebius",
+            "Ravelin",
+            "]init[ AG",
+            "EUROPEAN DYNAMICS",
+            "Consileon"
+          ]
+        }
+      ]
+    },
+    "americas": {
+      "status": "sent",
+      "attempts": [
+        {
+          "at": "20:40",
+          "status": "sent",
+          "company": "Drivetrain",
+          "warnings": [],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 9,
+            "gemini-3.1-flash-lite": 2,
+            "gemini-flash-lite-latest": 1
+          },
+          "tried": [
+            "RxCloud",
+            "Drivetrain",
+            "Aidaptive",
+            "Cresta",
+            "Coalition Technologies",
+            "Rechat"
+          ]
         }
       ]
     }
