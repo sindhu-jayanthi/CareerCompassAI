@@ -118,6 +118,20 @@
       "region": "americas",
       "date": "2026-12-08",
       "mode": "Strong fit for roles combining technical understanding and business/client communication, such as Solutions Consultant (FP&A Product Implementation), Technical Customer Success, Business Analyst, or Junior/Mid-level AI Application and Python engineering roles given Jayanthi's background in B2B SaaS onboarding, client coordination, and hands-on Python/FastAPI/AI development."
+    },
+    {
+      "name": "Revolut",
+      "domain": "revolut.com",
+      "region": "europe",
+      "date": "2026-12-09",
+      "mode": "Strong fit for roles that combine technical engineering (Python/FastAPI) and business/client engagement. Revolut's aggressive expansion in their 'Revolut Business' division and technical product ownership roles align closely with Jayanthi's background in B2B client management, requirements gathering, and hands-on Python/AI application development."
+    },
+    {
+      "name": "Cresta",
+      "domain": "cresta.com",
+      "region": "americas",
+      "date": "2026-12-09",
+      "mode": "Exceptional fit for technical customer-facing and AI implementation roles (Solutions Engineer, Technical Customer Success Manager, Forward Deployed Engineer, or AI Application Developer). Jayanthi's ~4.5 years of enterprise sales, customer onboarding, and B2B communication paired with her hands-on Python, FastAPI, PostgreSQL, and Gemini/LLM project experience matches the exact profile needed to bridge customer requirements with Cresta's enterprise AI platform."
     }
   ]
 }

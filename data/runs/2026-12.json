@@ -703,5 +703,80 @@
         }
       ]
     }
+  },
+  "2026-12-09": {
+    "asia": {
+      "status": "failed",
+      "attempts": [
+        {
+          "at": "22:45",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        }
+      ]
+    },
+    "gulf": {
+      "status": "failed",
+      "attempts": [
+        {
+          "at": "22:47",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        }
+      ]
+    },
+    "europe": {
+      "status": "sent",
+      "attempts": [
+        {
+          "at": "22:56",
+          "status": "sent",
+          "company": "Revolut",
+          "warnings": [
+            "Company is not confirmed as remote-first"
+          ],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 13,
+            "gemini-3.1-flash-lite": 2
+          },
+          "tried": [
+            "Ciklum",
+            "Nebius",
+            "Xebia",
+            "Eficode",
+            "DeepL",
+            "Revolut",
+            "Personio",
+            "ENSEK"
+          ]
+        }
+      ]
+    },
+    "americas": {
+      "status": "sent",
+      "attempts": [
+        {
+          "at": "23:24",
+          "status": "sent",
+          "company": "Cresta",
+          "warnings": [],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 9
+          },
+          "tried": [
+            "Cresta",
+            "Aidaptive",
+            "Signifyd",
+            "Upstart",
+            "GitLab",
+            "Coinbase",
+            "Censys",
+            "Reddit"
+          ]
+        }
+      ]
+    }
   }
 }
