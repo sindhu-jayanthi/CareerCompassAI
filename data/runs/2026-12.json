@@ -791,10 +791,39 @@
   },
   "2026-12-10": {
     "asia": {
-      "status": "failed",
+      "status": "sent",
       "attempts": [
         {
           "at": "09:58",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        },
+        {
+          "at": "13:09",
+          "status": "sent",
+          "company": "Bjak",
+          "warnings": [],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 3
+          },
+          "tried": [
+            "Arize AI",
+            "Bjak",
+            "OpenAI",
+            "Grab",
+            "SmartNews",
+            "Intrinsic",
+            "Rakuten"
+          ]
+        }
+      ]
+    },
+    "gulf": {
+      "status": "failed",
+      "attempts": [
+        {
+          "at": "13:10",
           "status": "failed",
           "error": "No usable company research report was produced."
         }
