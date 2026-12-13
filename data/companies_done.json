@@ -146,6 +146,13 @@
       "region": "asia",
       "date": "2026-12-12",
       "mode": "Strong fit for technical-business hybrid roles such as Technical Customer Success Manager, Solutions Engineer, AI Implementation Engineer, or AI Product Associate, leveraging candidate's dual background in software/Python/FastAPI and international edtech sales/onboarding."
+    },
+    {
+      "name": "SmartNews",
+      "domain": "smartnews.com",
+      "region": "asia",
+      "date": "2026-12-13",
+      "mode": "Unfavorable for direct remote employment from India due to lack of local entity/global remote hiring support, though technical alignment with their ML/Python/AI stack is strong."
     }
   ]
 }

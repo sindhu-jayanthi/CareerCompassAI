@@ -890,5 +890,36 @@
         }
       ]
     }
+  },
+  "2026-12-13": {
+    "asia": {
+      "status": "sent",
+      "attempts": [
+        {
+          "at": "10:53",
+          "status": "sent",
+          "company": "SmartNews",
+          "warnings": [
+            "Headquarters is outside the region or regional HQ evidence is insufficient",
+            "Company is not confirmed as remote-first"
+          ],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 9,
+            "gemini-3.1-flash-lite": 1
+          },
+          "tried": [
+            "ADVANCE.AI",
+            "PatSnap",
+            "Trax Retail",
+            "Carousell Group",
+            "Funding Societies",
+            "Mercari",
+            "SmartNews",
+            "Rakuten Group"
+          ]
+        }
+      ]
+    }
   }
 }
