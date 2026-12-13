@@ -920,6 +920,87 @@
           ]
         }
       ]
+    },
+    "gulf": {
+      "status": "sent",
+      "attempts": [
+        {
+          "at": "23:51",
+          "status": "sent",
+          "company": "Careem",
+          "warnings": [
+            "Company is not confirmed as remote-first"
+          ],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 8
+          },
+          "tried": [
+            "Careem",
+            "Bayt.com",
+            "Talabat",
+            "Foodics",
+            "Kitopi",
+            "Landmark Group",
+            "Astra Tech",
+            "Resemble Systems"
+          ]
+        }
+      ]
+    },
+    "europe": {
+      "status": "sent",
+      "attempts": [
+        {
+          "at": "23:54",
+          "status": "sent",
+          "company": "Nagarro",
+          "warnings": [
+            "Headquarters is outside the region or regional HQ evidence is insufficient",
+            "Company is not confirmed as remote-first"
+          ],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 9
+          },
+          "tried": [
+            "Ciklum",
+            "Nagarro",
+            "SoftwareOne",
+            "Endava",
+            "Xebia",
+            "Synthesia",
+            "DeepL",
+            "Contentful"
+          ]
+        }
+      ]
+    }
+  },
+  "2026-12-14": {
+    "americas": {
+      "status": "sent",
+      "attempts": [
+        {
+          "at": "00:02",
+          "status": "sent",
+          "company": "Crossover",
+          "warnings": [],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 8
+          },
+          "tried": [
+            "Crossover",
+            "Scale AI",
+            "TRM Labs",
+            "M3 USA",
+            "Allen Institute for AI (Ai2)",
+            "Upwork",
+            "Power Factors"
+          ]
+        }
+      ]
     }
   }
 }

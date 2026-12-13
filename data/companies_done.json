@@ -153,6 +153,27 @@
       "region": "asia",
       "date": "2026-12-13",
       "mode": "Unfavorable for direct remote employment from India due to lack of local entity/global remote hiring support, though technical alignment with their ML/Python/AI stack is strong."
+    },
+    {
+      "name": "Careem",
+      "domain": "careem.com",
+      "region": "gulf",
+      "date": "2026-12-13",
+      "mode": "Jayanthi's background in customer onboarding, B2B/B2C sales conversion, and technical exploration with Python, FastAPI, and Generative AI aligns well with tech-forward customer success, solutions, or junior AI engineering roles. However, because Careem primarily hires within its MENA/Pakistan operational footprint rather than remote from India, candidates would typically need to target roles supporting regional hubs or explore companies with direct India-remote structures."
+    },
+    {
+      "name": "Nagarro",
+      "domain": "nagarro.com",
+      "region": "europe",
+      "date": "2026-12-13",
+      "mode": ""
+    },
+    {
+      "name": "Crossover",
+      "domain": "crossover.com",
+      "region": "americas",
+      "date": "2026-12-14",
+      "mode": "An excellent fit for full-time remote roles matching Jayanthi's background in tech sales, customer success, business development, and foundational Python/AI development. Crossover explicitly lists remote full-time openings in India across Inside Sales, Account Management, Customer Support, and AI/Software Engineering, paying US-benchmark salaries."
     }
   ]
 }
