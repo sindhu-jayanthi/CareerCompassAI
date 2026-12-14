@@ -1001,6 +1001,16 @@
           ]
         }
       ]
+    },
+    "asia": {
+      "status": "failed",
+      "attempts": [
+        {
+          "at": "10:03",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        }
+      ]
     }
   }
 }
