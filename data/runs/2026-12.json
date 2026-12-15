@@ -1021,6 +1021,11 @@
           "at": "12:28",
           "status": "failed",
           "error": "No usable company research report was produced."
+        },
+        {
+          "at": "16:28",
+          "status": "failed",
+          "error": "No usable company research report was produced."
         }
       ]
     },
@@ -1029,6 +1034,21 @@
       "attempts": [
         {
           "at": "12:29",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        },
+        {
+          "at": "16:31",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        }
+      ]
+    },
+    "europe": {
+      "status": "failed",
+      "attempts": [
+        {
+          "at": "16:33",
           "status": "failed",
           "error": "No usable company research report was produced."
         }
