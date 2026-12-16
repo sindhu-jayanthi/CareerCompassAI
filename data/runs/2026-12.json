@@ -1054,5 +1054,17 @@
         }
       ]
     }
+  },
+  "2026-12-16": {
+    "asia": {
+      "status": "failed",
+      "attempts": [
+        {
+          "at": "10:02",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        }
+      ]
+    }
   }
 }
