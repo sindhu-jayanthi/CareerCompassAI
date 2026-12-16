@@ -1063,6 +1063,21 @@
           "at": "10:02",
           "status": "failed",
           "error": "No usable company research report was produced."
+        },
+        {
+          "at": "12:16",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        }
+      ]
+    },
+    "gulf": {
+      "status": "failed",
+      "attempts": [
+        {
+          "at": "12:18",
+          "status": "failed",
+          "error": "No usable company research report was produced."
         }
       ]
     }
