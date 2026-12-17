@@ -1149,6 +1149,11 @@
           "at": "15:55",
           "status": "failed",
           "error": "No usable company research report was produced."
+        },
+        {
+          "at": "16:31",
+          "status": "failed",
+          "error": "No usable company research report was produced."
         }
       ]
     },
@@ -1159,6 +1164,11 @@
           "at": "15:57",
           "status": "failed",
           "error": "Discovery returned no companies."
+        },
+        {
+          "at": "16:34",
+          "status": "failed",
+          "error": "No usable company research report was produced."
         }
       ]
     },
@@ -1167,6 +1177,11 @@
       "attempts": [
         {
           "at": "16:00",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        },
+        {
+          "at": "16:37",
           "status": "failed",
           "error": "No usable company research report was produced."
         }
