@@ -181,6 +181,20 @@
       "region": "americas",
       "date": "2026-12-16",
       "mode": "Strong fit for roles bridging technical execution and client communication, such as Solutions Engineer, Technical Customer Success Manager, or AI Implementation/Support roles, given the candidate's combination of US client management experience and Python/FastAPI/GenAI technical projects."
+    },
+    {
+      "name": "Xebia",
+      "domain": "xebia.com",
+      "region": "europe",
+      "date": "2026-12-17",
+      "mode": "An excellent match for roles combining technical execution (Python, FastAPI, AI/LLM integration) and business-facing communication (client onboarding, technical sales support, solutions engineering, or technical customer success), especially given Xebia's major presence in Hyderabad, Bengaluru, and Gurugram."
+    },
+    {
+      "name": "GitLab",
+      "domain": "about.gitlab.com",
+      "region": "americas",
+      "date": "2026-12-17",
+      "mode": "Strong fit for roles combining Python/FastAPI/AI development with customer engagement, technical support, or technical success (such as Solutions Engineer, Technical Customer Success Manager, or AI Implementation Engineer), given Jayanthi's unique blend of software engineering foundation, hands-on FastAPI/AI project work, and 4.5 years of international B2B client management and onboarding experience."
     }
   ]
 }

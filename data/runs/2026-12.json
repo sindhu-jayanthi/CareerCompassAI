@@ -1154,6 +1154,11 @@
           "at": "16:31",
           "status": "failed",
           "error": "No usable company research report was produced."
+        },
+        {
+          "at": "19:10",
+          "status": "failed",
+          "error": "No usable company research report was produced."
         }
       ]
     },
@@ -1169,11 +1174,16 @@
           "at": "16:34",
           "status": "failed",
           "error": "No usable company research report was produced."
+        },
+        {
+          "at": "19:12",
+          "status": "failed",
+          "error": "No usable company research report was produced."
         }
       ]
     },
     "europe": {
-      "status": "failed",
+      "status": "sent",
       "attempts": [
         {
           "at": "16:00",
@@ -1184,6 +1194,55 @@
           "at": "16:37",
           "status": "failed",
           "error": "No usable company research report was produced."
+        },
+        {
+          "at": "19:22",
+          "status": "sent",
+          "company": "Xebia",
+          "warnings": [
+            "Company is not confirmed as remote-first"
+          ],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 12,
+            "gemini-3.1-flash-lite": 2,
+            "gemini-flash-lite-latest": 2
+          },
+          "tried": [
+            "Ciklum",
+            "Sumsub",
+            "Dataiku",
+            "Xebia",
+            "Synthesia",
+            "DeepL",
+            "Mistral AI",
+            "Avenga"
+          ]
+        }
+      ]
+    },
+    "americas": {
+      "status": "sent",
+      "attempts": [
+        {
+          "at": "19:57",
+          "status": "sent",
+          "company": "GitLab",
+          "warnings": [],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 9
+          },
+          "tried": [
+            "GitLab",
+            "Databricks",
+            "Mozilla",
+            "Reddit",
+            "Pinterest",
+            "Signifyd",
+            "Asurion",
+            "Elastic"
+          ]
         }
       ]
     }
