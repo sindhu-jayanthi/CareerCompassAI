@@ -1311,6 +1311,32 @@
           ]
         }
       ]
+    },
+    "americas": {
+      "status": "sent",
+      "attempts": [
+        {
+          "at": "21:39",
+          "status": "sent",
+          "company": "TRM Labs",
+          "warnings": [],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 13,
+            "gemini-3.1-flash-lite": 2
+          },
+          "tried": [
+            "FourKites",
+            "Signifyd",
+            "Cognizant",
+            "TRM Labs",
+            "Mozilla",
+            "Reddit",
+            "Affirm",
+            "OneMagnify"
+          ]
+        }
+      ]
     }
   }
 }
