@@ -216,6 +216,13 @@
       "region": "europe",
       "date": "2026-12-19",
       "mode": "While EverAI is an exciting AI startup, its remote roles currently require residency in specific European countries. Since the candidate is based in India, direct employment is currently restricted by geographical eligibility, though worth monitoring if they expand global remote hiring."
+    },
+    {
+      "name": "Alignerr (by Labelbox)",
+      "domain": "alignerr.com",
+      "region": "americas",
+      "date": "2026-12-19",
+      "mode": "Strong fit for remote Python development, AI application engineering, and technical contractor roles (such as AI Trainer, Coding Evaluator, or Backend AI Tooling Contractor), as well as potential future full-time roles at Labelbox spanning Python SDK development, backend engineering, or forward deployed engineering."
     }
   ]
 }
