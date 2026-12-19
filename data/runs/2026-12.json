@@ -1338,5 +1338,50 @@
         }
       ]
     }
+  },
+  "2026-12-19": {
+    "asia": {
+      "status": "failed",
+      "attempts": [
+        {
+          "at": "15:07",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        }
+      ]
+    },
+    "gulf": {
+      "status": "failed",
+      "attempts": [
+        {
+          "at": "15:10",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        }
+      ]
+    },
+    "europe": {
+      "status": "sent",
+      "attempts": [
+        {
+          "at": "15:17",
+          "status": "sent",
+          "company": "EverAI",
+          "warnings": [
+            "Headquarters is outside the region or regional HQ evidence is insufficient"
+          ],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 11
+          },
+          "tried": [
+            "Mistral AI",
+            "Nebius",
+            "EverAI",
+            "Ciklum"
+          ]
+        }
+      ]
+    }
   }
 }
