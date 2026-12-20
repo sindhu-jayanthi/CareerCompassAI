@@ -1435,26 +1435,73 @@
           "at": "15:15",
           "status": "failed",
           "error": "No usable company research report was produced."
+        },
+        {
+          "at": "15:38",
+          "status": "failed",
+          "error": "No usable company research report was produced."
         }
       ]
     },
     "gulf": {
-      "status": "failed",
+      "status": "sent",
       "attempts": [
         {
           "at": "15:17",
           "status": "failed",
           "error": "No usable company research report was produced."
+        },
+        {
+          "at": "15:40",
+          "status": "sent",
+          "company": "Squadio",
+          "warnings": [],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 9
+          },
+          "tried": [
+            "G42",
+            "Tamara",
+            "Tabby",
+            "Property Finder",
+            "Kitopi",
+            "Landmark Group",
+            "Squadio",
+            "Resemble Systems"
+          ]
         }
       ]
     },
     "europe": {
-      "status": "failed",
+      "status": "sent",
       "attempts": [
         {
           "at": "15:20",
           "status": "failed",
           "error": "No usable company research report was produced."
+        },
+        {
+          "at": "15:45",
+          "status": "sent",
+          "company": "Spotify",
+          "warnings": [
+            "Company is not confirmed as remote-first"
+          ],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 9
+          },
+          "tried": [
+            "Ciklum",
+            "Builder.ai",
+            "Aiven",
+            "Celonis",
+            "Cognite",
+            "Bloomreach",
+            "Spotify",
+            "Wise"
+          ]
         }
       ]
     }
