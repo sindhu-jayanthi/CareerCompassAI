@@ -1509,6 +1509,32 @@
           ]
         }
       ]
+    },
+    "americas": {
+      "status": "sent",
+      "attempts": [
+        {
+          "at": "21:00",
+          "status": "sent",
+          "company": "Zapier",
+          "warnings": [],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 11,
+            "gemini-3.1-flash-lite": 1
+          },
+          "tried": [
+            "Databricks",
+            "Glean",
+            "EPAM Systems",
+            "RxCloud",
+            "Postman",
+            "Zapier",
+            "Elastic",
+            "Aidaptive"
+          ]
+        }
+      ]
     }
   }
 }
