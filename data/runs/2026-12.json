@@ -1426,5 +1426,37 @@
         }
       ]
     }
+  },
+  "2026-12-20": {
+    "asia": {
+      "status": "failed",
+      "attempts": [
+        {
+          "at": "15:15",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        }
+      ]
+    },
+    "gulf": {
+      "status": "failed",
+      "attempts": [
+        {
+          "at": "15:17",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        }
+      ]
+    },
+    "europe": {
+      "status": "failed",
+      "attempts": [
+        {
+          "at": "15:20",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        }
+      ]
+    }
   }
 }
