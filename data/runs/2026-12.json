@@ -1550,6 +1550,11 @@
           "at": "17:20",
           "status": "failed",
           "error": "No usable company research report was produced."
+        },
+        {
+          "at": "21:27",
+          "status": "failed",
+          "error": "No usable company research report was produced."
         }
       ]
     },
@@ -1563,6 +1568,11 @@
         },
         {
           "at": "17:21",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        },
+        {
+          "at": "21:40",
           "status": "failed",
           "error": "No usable company research report was produced."
         }
@@ -1589,6 +1599,32 @@
             "Nebius",
             "Capgemini",
             "Logicalis Spain"
+          ]
+        }
+      ]
+    },
+    "americas": {
+      "status": "sent",
+      "attempts": [
+        {
+          "at": "21:54",
+          "status": "sent",
+          "company": "Aidaptive",
+          "warnings": [],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 13,
+            "gemini-3.1-flash-lite": 2,
+            "gemini-flash-lite-latest": 2
+          },
+          "tried": [
+            "Aidaptive",
+            "AssetIntel",
+            "RxCloud",
+            "Intetics",
+            "DraftKings Inc.",
+            "Xsolla",
+            "Affirm"
           ]
         }
       ]
