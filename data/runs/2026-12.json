@@ -1545,6 +1545,11 @@
           "at": "16:36",
           "status": "failed",
           "error": "No usable company research report was produced."
+        },
+        {
+          "at": "17:20",
+          "status": "failed",
+          "error": "No usable company research report was produced."
         }
       ]
     },
@@ -1555,16 +1560,36 @@
           "at": "16:38",
           "status": "failed",
           "error": "Discovery returned no companies."
+        },
+        {
+          "at": "17:21",
+          "status": "failed",
+          "error": "No usable company research report was produced."
         }
       ]
     },
     "europe": {
-      "status": "failed",
+      "status": "sent",
       "attempts": [
         {
           "at": "16:41",
           "status": "failed",
           "error": "No usable company research report was produced."
+        },
+        {
+          "at": "17:27",
+          "status": "sent",
+          "company": "Nebius",
+          "warnings": [],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 8
+          },
+          "tried": [
+            "Nebius",
+            "Capgemini",
+            "Logicalis Spain"
+          ]
         }
       ]
     }
