@@ -265,6 +265,13 @@
       "region": "gulf",
       "date": "2026-12-22",
       "mode": "Not a fit for direct employment due to strict UAE on-site and local residency requirements for their engineering roles. However, their product architecture (FastAPI, Python, Gemini APIs, RAG, AI workflow tools) aligns directly with Jayanthi's technical stack."
+    },
+    {
+      "name": "Bitrefill",
+      "domain": "bitrefill.com",
+      "region": "europe",
+      "date": "2026-12-22",
+      "mode": "Strong fit for remote hybrid-technical, customer success, technical business development, or junior-to-mid developer and product support roles that benefit from both commercial client experience and Python/API technical familiarity."
     }
   ]
 }
