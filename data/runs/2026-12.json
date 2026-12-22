@@ -1629,5 +1629,53 @@
         }
       ]
     }
+  },
+  "2026-12-22": {
+    "asia": {
+      "status": "failed",
+      "attempts": [
+        {
+          "at": "16:11",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        }
+      ]
+    },
+    "gulf": {
+      "status": "sent",
+      "attempts": [
+        {
+          "at": "16:15",
+          "status": "sent",
+          "company": "Birbal AI",
+          "warnings": [
+            "Company is not confirmed as remote-first"
+          ],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 9
+          },
+          "tried": [
+            "G42",
+            "Landmark Group",
+            "Resemble Systems",
+            "Ciklum",
+            "BRAHMA AI",
+            "Birbal AI",
+            "Assystem"
+          ]
+        }
+      ]
+    },
+    "europe": {
+      "status": "failed",
+      "attempts": [
+        {
+          "at": "16:18",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        }
+      ]
+    }
   }
 }
