@@ -272,6 +272,13 @@
       "region": "europe",
       "date": "2026-12-22",
       "mode": "Strong fit for remote hybrid-technical, customer success, technical business development, or junior-to-mid developer and product support roles that benefit from both commercial client experience and Python/API technical familiarity."
+    },
+    {
+      "name": "Twilio",
+      "domain": "twilio.com",
+      "region": "americas",
+      "date": "2026-12-22",
+      "mode": "Strong fit for hybrid technical and customer-facing roles such as Forward Deployed Engineer, Solutions Engineer, or Technical Customer Success / Onboarding roles due to the unique blend of 4.5 years of B2B client management/sales experience and emerging Python/FastAPI/GenAI development skills."
     }
   ]
 }
