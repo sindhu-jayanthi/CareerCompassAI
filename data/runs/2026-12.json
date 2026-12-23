@@ -1741,6 +1741,11 @@
           "at": "17:00",
           "status": "failed",
           "error": "No usable company research report was produced."
+        },
+        {
+          "at": "19:41",
+          "status": "failed",
+          "error": "No usable company research report was produced."
         }
       ]
     },
@@ -1754,6 +1759,11 @@
         },
         {
           "at": "17:01",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        },
+        {
+          "at": "19:43",
           "status": "failed",
           "error": "No usable company research report was produced."
         }
@@ -1782,6 +1792,31 @@
             "DeepL",
             "Contentsquare",
             "SUSE"
+          ]
+        }
+      ]
+    },
+    "americas": {
+      "status": "sent",
+      "attempts": [
+        {
+          "at": "19:59",
+          "status": "sent",
+          "company": "Mozilla",
+          "warnings": [],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 9
+          },
+          "tried": [
+            "Signifyd",
+            "Mozilla",
+            "Bold Penguin",
+            "Upstart",
+            "Pinterest",
+            "Reddit",
+            "Coinbase",
+            "Entefy"
           ]
         }
       ]
