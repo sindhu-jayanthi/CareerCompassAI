@@ -300,6 +300,13 @@
       "region": "europe",
       "date": "2026-12-24",
       "mode": "Strong fit for roles combining Python backend engineering, AI application development, or technical customer success. The candidate's background in B2B sales/customer success combined with hands-on FastAPI, PostgreSQL, and Python skills offers a unique bridge between commercial enterprise requirements and technical architecture."
+    },
+    {
+      "name": "Posit Software, PBC",
+      "domain": "posit.co",
+      "region": "americas",
+      "date": "2026-12-24",
+      "mode": "Strong alignment for technical customer success, solutions engineering, or developer advocacy roles involving Python and data science tooling. However, strict remote location eligibility rules may apply depending on US entity requirements."
     }
   ]
 }
