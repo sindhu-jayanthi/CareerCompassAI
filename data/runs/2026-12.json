@@ -1821,5 +1821,53 @@
         }
       ]
     }
+  },
+  "2026-12-24": {
+    "asia": {
+      "status": "failed",
+      "attempts": [
+        {
+          "at": "16:21",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        }
+      ]
+    },
+    "gulf": {
+      "status": "failed",
+      "attempts": [
+        {
+          "at": "16:24",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        }
+      ]
+    },
+    "europe": {
+      "status": "sent",
+      "attempts": [
+        {
+          "at": "16:28",
+          "status": "sent",
+          "company": "Makersite GmbH",
+          "warnings": [],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 11,
+            "gemini-3.1-flash-lite": 1
+          },
+          "tried": [
+            "Ciklum",
+            "Makersite",
+            "Capgemini",
+            "Bosch",
+            "Mistral AI",
+            "Celonis",
+            "Synthesia",
+            "Klarna"
+          ]
+        }
+      ]
+    }
   }
 }
