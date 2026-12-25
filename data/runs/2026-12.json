@@ -1914,5 +1914,37 @@
         }
       ]
     }
+  },
+  "2026-12-25": {
+    "asia": {
+      "status": "failed",
+      "attempts": [
+        {
+          "at": "16:30",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        }
+      ]
+    },
+    "gulf": {
+      "status": "failed",
+      "attempts": [
+        {
+          "at": "16:32",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        }
+      ]
+    },
+    "europe": {
+      "status": "failed",
+      "attempts": [
+        {
+          "at": "16:34",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        }
+      ]
+    }
   }
 }
