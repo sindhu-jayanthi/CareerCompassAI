@@ -1928,6 +1928,11 @@
           "at": "17:02",
           "status": "failed",
           "error": "No usable company research report was produced."
+        },
+        {
+          "at": "19:40",
+          "status": "failed",
+          "error": "No usable company research report was produced."
         }
       ]
     },
@@ -1989,6 +1994,29 @@
             "Mistral AI",
             "Strapi",
             "Software AG"
+          ]
+        }
+      ]
+    },
+    "americas": {
+      "status": "sent",
+      "attempts": [
+        {
+          "at": "19:47",
+          "status": "sent",
+          "company": "Oportun",
+          "warnings": [],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 12
+          },
+          "tried": [
+            "Oportun",
+            "RxCloud",
+            "Databricks",
+            "Glean",
+            "micro1",
+            "Fluence International, Inc."
           ]
         }
       ]
