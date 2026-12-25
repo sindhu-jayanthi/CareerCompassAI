@@ -307,6 +307,20 @@
       "region": "americas",
       "date": "2026-12-24",
       "mode": "Strong alignment for technical customer success, solutions engineering, or developer advocacy roles involving Python and data science tooling. However, strict remote location eligibility rules may apply depending on US entity requirements."
+    },
+    {
+      "name": "OurTeam",
+      "domain": "ourteam.com",
+      "region": "gulf",
+      "date": "2026-12-25",
+      "mode": "Strong fit for remote roles combining technical AI application building and client engagement, such as Technical Customer Success Manager, AI Implementation Engineer, Solutions Engineer, or AI Product Associate, leveraging 4.5 years of B2B/B2C sales/customer success experience and recent Python/FastAPI/GenAI project work."
+    },
+    {
+      "name": "Mambu",
+      "domain": "mambu.com",
+      "region": "europe",
+      "date": "2026-12-25",
+      "mode": "Extremely strong fit for Technical Customer Success Manager, Solutions Engineer, or Forward Deployed / Implementation Engineer roles. Jayanthi's 4.5 years of US B2B/B2C client onboarding, proposal management, and training coordination combined with practical Python/FastAPI/PostgreSQL skills and AI project development directly maps to Mambu's client-facing technical delivery and SaaS banking platform ecosystem."
     }
   ]
 }

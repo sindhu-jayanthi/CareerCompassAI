@@ -1923,26 +1923,73 @@
           "at": "16:30",
           "status": "failed",
           "error": "No usable company research report was produced."
+        },
+        {
+          "at": "17:02",
+          "status": "failed",
+          "error": "No usable company research report was produced."
         }
       ]
     },
     "gulf": {
-      "status": "failed",
+      "status": "sent",
       "attempts": [
         {
           "at": "16:32",
           "status": "failed",
           "error": "No usable company research report was produced."
+        },
+        {
+          "at": "17:06",
+          "status": "sent",
+          "company": "OurTeam",
+          "warnings": [],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 13
+          },
+          "tried": [
+            "Resemble Systems",
+            "Landmark Group",
+            "Tabby",
+            "Property Finder",
+            "Bayt.com",
+            "Puffy",
+            "OurTeam",
+            "Cortex Solutions"
+          ]
         }
       ]
     },
     "europe": {
-      "status": "failed",
+      "status": "sent",
       "attempts": [
         {
           "at": "16:34",
           "status": "failed",
           "error": "No usable company research report was produced."
+        },
+        {
+          "at": "17:10",
+          "status": "sent",
+          "company": "Mambu",
+          "warnings": [
+            "Company is not confirmed as remote-first"
+          ],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 10
+          },
+          "tried": [
+            "Elastic",
+            "Celonis",
+            "Ciklum",
+            "DeepL",
+            "Mambu",
+            "Mistral AI",
+            "Strapi",
+            "Software AG"
+          ]
         }
       ]
     }
