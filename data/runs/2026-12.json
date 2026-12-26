@@ -2035,6 +2035,11 @@
           "at": "16:31",
           "status": "failed",
           "error": "No usable company research report was produced."
+        },
+        {
+          "at": "19:05",
+          "status": "failed",
+          "error": "No usable company research report was produced."
         }
       ]
     },
@@ -2048,6 +2053,11 @@
         },
         {
           "at": "16:33",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        },
+        {
+          "at": "19:07",
           "status": "failed",
           "error": "No usable company research report was produced."
         }
@@ -2077,6 +2087,31 @@
             "Synthesia",
             "Bird",
             "Personio"
+          ]
+        }
+      ]
+    },
+    "americas": {
+      "status": "sent",
+      "attempts": [
+        {
+          "at": "19:11",
+          "status": "sent",
+          "company": "Weights & Biases",
+          "warnings": [],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 9
+          },
+          "tried": [
+            "Databricks",
+            "Cohere",
+            "Glean",
+            "Scale AI",
+            "Weights & Biases",
+            "Pinecone",
+            "Postman",
+            "DataStax"
           ]
         }
       ]

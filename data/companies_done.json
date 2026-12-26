@@ -335,6 +335,13 @@
       "region": "europe",
       "date": "2026-12-26",
       "mode": "Strong fit for Solutions Engineering, Technical Customer Success, or Technical Account Management roles that bridge modern APIs/AI tooling with enterprise customer requirements."
+    },
+    {
+      "name": "Weights & Biases",
+      "domain": "wandb.ai",
+      "region": "americas",
+      "date": "2026-12-26",
+      "mode": "Strong fit for technical-commercial roles such as Solutions Engineer, Technical Customer Success Manager, or AI Implementation Engineer. The candidate bridges deep customer-facing acumen (~4.5 years in US B2B/B2C sales and onboarding) with hands-on Python/FastAPI/GenAI development (FastAPI, PostgreSQL, Gemini, Tavily) and foundational enterprise IT exposure (Java, SQL, COBOL at TCS)."
     }
   ]
 }
