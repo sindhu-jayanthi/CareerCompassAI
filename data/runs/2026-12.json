@@ -2021,5 +2021,55 @@
         }
       ]
     }
+  },
+  "2026-12-26": {
+    "asia": {
+      "status": "failed",
+      "attempts": [
+        {
+          "at": "16:02",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        }
+      ]
+    },
+    "gulf": {
+      "status": "failed",
+      "attempts": [
+        {
+          "at": "16:03",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        }
+      ]
+    },
+    "europe": {
+      "status": "sent",
+      "attempts": [
+        {
+          "at": "16:08",
+          "status": "sent",
+          "company": "Contentful (now part of Salesforce)",
+          "warnings": [
+            "Company is not confirmed as remote-first"
+          ],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 12,
+            "gemini-3.1-flash-lite": 1
+          },
+          "tried": [
+            "Mistral AI",
+            "DeepL",
+            "Elastic",
+            "Miro",
+            "Contentful",
+            "Synthesia",
+            "Bird",
+            "Personio"
+          ]
+        }
+      ]
+    }
   }
 }
