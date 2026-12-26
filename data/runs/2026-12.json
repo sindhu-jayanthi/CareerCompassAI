@@ -2030,6 +2030,11 @@
           "at": "16:02",
           "status": "failed",
           "error": "No usable company research report was produced."
+        },
+        {
+          "at": "16:31",
+          "status": "failed",
+          "error": "No usable company research report was produced."
         }
       ]
     },
@@ -2038,6 +2043,11 @@
       "attempts": [
         {
           "at": "16:03",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        },
+        {
+          "at": "16:33",
           "status": "failed",
           "error": "No usable company research report was produced."
         }
