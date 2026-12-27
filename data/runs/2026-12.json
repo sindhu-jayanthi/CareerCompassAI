@@ -2125,6 +2125,11 @@
           "at": "16:10",
           "status": "failed",
           "error": "No usable company research report was produced."
+        },
+        {
+          "at": "16:40",
+          "status": "failed",
+          "error": "No usable company research report was produced."
         }
       ]
     },
@@ -2135,16 +2140,35 @@
           "at": "16:13",
           "status": "failed",
           "error": "No usable company research report was produced."
+        },
+        {
+          "at": "16:43",
+          "status": "failed",
+          "error": "No usable company research report was produced."
         }
       ]
     },
     "europe": {
-      "status": "failed",
+      "status": "sent",
       "attempts": [
         {
           "at": "16:15",
           "status": "failed",
           "error": "No usable company research report was produced."
+        },
+        {
+          "at": "16:48",
+          "status": "sent",
+          "company": "Mimica",
+          "warnings": [],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 9
+          },
+          "tried": [
+            "Langfuse",
+            "Mimica"
+          ]
         }
       ]
     }
