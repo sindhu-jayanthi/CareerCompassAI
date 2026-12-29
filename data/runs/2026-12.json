@@ -2345,6 +2345,11 @@
           "at": "18:10",
           "status": "failed",
           "error": "No usable company research report was produced."
+        },
+        {
+          "at": "20:49",
+          "status": "failed",
+          "error": "No usable company research report was produced."
         }
       ]
     },
@@ -2358,6 +2363,21 @@
         },
         {
           "at": "18:13",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        },
+        {
+          "at": "20:53",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        }
+      ]
+    },
+    "americas": {
+      "status": "failed",
+      "attempts": [
+        {
+          "at": "20:55",
           "status": "failed",
           "error": "No usable company research report was produced."
         }
