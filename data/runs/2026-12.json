@@ -2302,12 +2302,34 @@
   },
   "2026-12-29": {
     "asia": {
-      "status": "failed",
+      "status": "sent",
       "attempts": [
         {
           "at": "17:03",
           "status": "failed",
           "error": "No usable company research report was produced."
+        },
+        {
+          "at": "18:07",
+          "status": "sent",
+          "company": "Deepgram",
+          "warnings": [
+            "Insufficient global-hiring evidence"
+          ],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 14,
+            "gemini-3.1-flash-lite": 2
+          },
+          "tried": [
+            "Arize AI",
+            "Airwallex",
+            "Deepgram",
+            "H2O.ai",
+            "Apryse",
+            "OpenAI",
+            "LangChain"
+          ]
         }
       ]
     },
@@ -2318,6 +2340,11 @@
           "at": "17:05",
           "status": "failed",
           "error": "No usable company research report was produced."
+        },
+        {
+          "at": "18:10",
+          "status": "failed",
+          "error": "No usable company research report was produced."
         }
       ]
     },
@@ -2326,6 +2353,11 @@
       "attempts": [
         {
           "at": "17:08",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        },
+        {
+          "at": "18:13",
           "status": "failed",
           "error": "No usable company research report was produced."
         }
