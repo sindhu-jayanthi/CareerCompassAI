@@ -391,6 +391,13 @@
       "region": "europe",
       "date": "2026-12-30",
       "mode": "Logicalis Spain maintains a hybrid model with office requirements in Madrid (Alcobendas) and does not currently sponsor or hire remote candidates based in India. Therefore, direct employment at Logicalis Spain is not an active fit for an India-based remote applicant without local work authorization in Spain."
+    },
+    {
+      "name": "Affirm",
+      "domain": "affirm.com",
+      "region": "americas",
+      "date": "2026-12-30",
+      "mode": "Excellent fit for Backend Software Engineering, Solutions Engineering, or Technical Customer Success Management. Candidate's combination of technical foundation (Python, PostgreSQL) and B2B sales/customer success experience makes them a strong contender for roles at the intersection of product and engineering."
     }
   ]
 }
