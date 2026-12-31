@@ -2505,6 +2505,11 @@
           "at": "17:50",
           "status": "failed",
           "error": "No usable company research report was produced."
+        },
+        {
+          "at": "20:20",
+          "status": "failed",
+          "error": "No usable company research report was produced."
         }
       ]
     },
@@ -2518,6 +2523,11 @@
         },
         {
           "at": "17:51",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        },
+        {
+          "at": "20:21",
           "status": "failed",
           "error": "No usable company research report was produced."
         }
@@ -2546,6 +2556,31 @@
             "Proton",
             "Celonis",
             "Langfuse"
+          ]
+        }
+      ]
+    },
+    "americas": {
+      "status": "sent",
+      "attempts": [
+        {
+          "at": "20:29",
+          "status": "sent",
+          "company": "Cambium Learning Group",
+          "warnings": [],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 9
+          },
+          "tried": [
+            "Cambium Learning Group",
+            "Databricks",
+            "Atlassian",
+            "Coinbase",
+            "CrowdStrike",
+            "Upwork",
+            "Canva",
+            "Bold Penguin"
           ]
         }
       ]
