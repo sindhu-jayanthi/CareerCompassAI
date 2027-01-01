@@ -412,6 +412,27 @@
       "region": "americas",
       "date": "2026-12-31",
       "mode": "Good fit for remote technical customer-facing or AI implementation roles if candidate targets U.S.-authorized remote arrangements or localized contracting, though direct full-time employment is currently restricted to U.S. applicants/residents due to tax, compliance, and payroll setups."
+    },
+    {
+      "name": "ITCAN",
+      "domain": "itcan.co",
+      "region": "gulf",
+      "date": "2027-01-01",
+      "mode": "Strong fit for hybrid technical-business roles such as Technical Customer Success, AI Implementation, Solutions Engineering, or Junior GenAI / AI Application Development, given the candidate's combination of US client management/sales experience and practical Python/FastAPI/GenAI building skills."
+    },
+    {
+      "name": "ElevenLabs",
+      "domain": "elevenlabs.io",
+      "region": "europe",
+      "date": "2027-01-01",
+      "mode": "Strong fit for technical customer-facing or engineering-adjacent roles (such as Forward Deployed Engineer or Technical Customer Success / Deployment roles) where Jayanthi's Python/FastAPI technical foundation meets her 4.5 years of international client management, onboarding, and B2B execution."
+    },
+    {
+      "name": "Coinbase",
+      "domain": "coinbase.com",
+      "region": "americas",
+      "date": "2027-01-01",
+      "mode": "Strong fit for technical customer-facing or backend roles (such as Technical Support, Customer Success, Solutions Engineer, or Software/AI Engineer roles) given the candidate's combination of 4.5 years in B2B/customer success/sales and foundational Python/FastAPI/AI development skills. Coinbase actively hires Remote - India technical roles."
     }
   ]
 }
