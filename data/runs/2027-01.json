@@ -114,12 +114,34 @@
   },
   "2027-01-02": {
     "asia": {
-      "status": "failed",
+      "status": "sent",
       "attempts": [
         {
           "at": "16:15",
           "status": "failed",
           "error": "No usable company research report was produced."
+        },
+        {
+          "at": "17:01",
+          "status": "sent",
+          "company": "Trax",
+          "warnings": [
+            "Company is not confirmed as remote-first"
+          ],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 8
+          },
+          "tried": [
+            "Arize AI",
+            "OpenAI",
+            "Apryse",
+            "H2O.ai",
+            "Trax",
+            "LangChain",
+            "Mercari",
+            "Rakuten"
+          ]
         }
       ]
     },
@@ -128,6 +150,11 @@
       "attempts": [
         {
           "at": "16:18",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        },
+        {
+          "at": "17:02",
           "status": "failed",
           "error": "No usable company research report was produced."
         }
