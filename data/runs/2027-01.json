@@ -111,5 +111,52 @@
         }
       ]
     }
+  },
+  "2027-01-02": {
+    "asia": {
+      "status": "failed",
+      "attempts": [
+        {
+          "at": "16:15",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        }
+      ]
+    },
+    "gulf": {
+      "status": "failed",
+      "attempts": [
+        {
+          "at": "16:18",
+          "status": "failed",
+          "error": "No usable company research report was produced."
+        }
+      ]
+    },
+    "europe": {
+      "status": "sent",
+      "attempts": [
+        {
+          "at": "16:21",
+          "status": "sent",
+          "company": "Supermetrics",
+          "warnings": [],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 8
+          },
+          "tried": [
+            "Ciklum",
+            "DeepL",
+            "Mistral AI",
+            "Aiven",
+            "Synthesia",
+            "Strapi",
+            "Supermetrics",
+            "Elastic"
+          ]
+        }
+      ]
+    }
   }
 }
