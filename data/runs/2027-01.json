@@ -157,6 +157,11 @@
           "at": "17:02",
           "status": "failed",
           "error": "No usable company research report was produced."
+        },
+        {
+          "at": "19:28",
+          "status": "failed",
+          "error": "No usable company research report was produced."
         }
       ]
     },
@@ -181,6 +186,31 @@
             "Strapi",
             "Supermetrics",
             "Elastic"
+          ]
+        }
+      ]
+    },
+    "americas": {
+      "status": "sent",
+      "attempts": [
+        {
+          "at": "19:37",
+          "status": "sent",
+          "company": "Supabase",
+          "warnings": [],
+          "writer": "Gemini or Python fallback",
+          "gemini_calls": {
+            "gemini-3.5-flash-lite": 10
+          },
+          "tried": [
+            "Cotiviti",
+            "Supabase",
+            "Egen",
+            "Automattic",
+            "micro1",
+            "G2i Inc.",
+            "Xsolla",
+            "DuckDuckGo"
           ]
         }
       ]
